@@ -1,25 +1,21 @@
-Mage tool specs
-v1.0.0
- 
-quick install
-linux
-Download ZF (minimal package)
-Extract ZF archive somewhere like /home/username/lib/ZendFramework
-Create symbolic link to ZF: ln -s /home/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf
-Execute zf --help  and ensure it works
-Download mage tool archive
-Extract it to the library directory /home/username/lib/MTool
-On this step lib directory will contain ZendFramework and MTool
-Under the home directory create file ~/.zf
-Paste the following 2 lines inside:
-         php.include_path=".:/home/username/lib/MTool:~/lib/ZendFramework/library:/usr/bin/pear"
-         basicloader.classes.1 = "MtoolManifest"
+## linux
+Download ZF (minimal package)<br>
+Extract ZF archive somewhere like /home/username/lib/ZendFramework<br>
+Create symbolic link to ZF: ln -s /home/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf<br>
+Execute zf --help  and ensure it works<br>
+Download mage tool archive<br>
+Extract it to the library directory /home/username/lib/MTool<br>
+On this step lib directory will contain ZendFramework and MTool<br>
+Under the home directory create file ~/.zf<br>
+Paste the following 2 lines inside:<br>
+           `php.include_path=".:/home/username/lib/MTool:~/lib/ZendFramework/library:/usr/bin/pear"`
+`           basicloader.classes.1 = "MtoolManifest"`
 Execute zf info mtool to ensure it’sworking
 Browse to the magento project root and then execute tool commands
  
-windows
+## windows
 I did not have any luck installing zend tool on Windows.
-module tools
+## module tools
 1. create module
 Syntax:
 zf create mage-module

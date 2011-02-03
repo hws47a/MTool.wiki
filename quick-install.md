@@ -1,37 +1,42 @@
-## linux
-Download ZF (minimal package)<br>
-Extract ZF archive somewhere like /home/username/lib/ZendFramework<br>
-Create symbolic link to ZF: ln -s /home/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf<br>
-Execute zf --help  and ensure it works<br>
-Download mage tool archive<br>
-Extract it to the library directory /home/username/lib/MTool<br>
-On this step lib directory will contain ZendFramework and MTool<br>
-Under the home directory create file ~/.zf<br>
-Paste the following 2 lines inside:<br>
-           `php.include_path=".:/home/username/lib/MTool:~/lib/ZendFramework/library:/usr/bin/pear"`
-`           basicloader.classes.1 = "MtoolManifest"`
-Execute zf info mtool to ensure it’sworking
-Browse to the magento project root and then execute tool commands
+# linux  
+# linux  
+1. Download ZF (minimal package)  
+1. Extract ZF archive somewhere like /home/username/lib/ZendFramework  
+1. Create symbolic link to ZF: `ln -s /home/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  
+1. Execute `zf --help`  and ensure it works  
+1. Download mage tool archive  
+1. Extract it to the library directory /home/username/lib/MTool  
+1. On this step lib directory will contain ZendFramework and MTool  
+1. Under the home directory create file ~/.zf  
+1. Paste the following 2 lines inside:  
+         php.include_path=".:/home/username/lib/MTool:~/lib/ZendFramework/library:/usr/bin/pear"
+         basicloader.classes.1 = "MtoolManifest"
+1. Execute `zf info mtool` to ensure it’s working  
+1. Browse to the magento project root and then execute tool commands  
+
+
+# windows
+I did not have any luck installing zend tool on Windows.  
+
+***
+
+# module tools
+## create module  
+Syntax:  
+`zf create mage-module`  
+Will ask for:  
+         company name: Company  
+         module name: Mymodule  
  
-## windows
-I did not have any luck installing zend tool on Windows.
-## module tools
-1. create module
-Syntax:
-zf create mage-module
-Will ask for:
-> company name: Company
-> module name: Mymodule
- 
-Oneline syntax:
-zf create mage-module company/module
+One line syntax:  
+`zf create mage-module company/module`
  
 Will create:
 Folder app/code/local/Company/Mymodule/etc
 File config.xml with default content
 File app/etc/modules/Company_Mymodule.xml with default content
  
-2. install module
+## install module
 Syntax:
 zf install mage-module
 Will ask for:
@@ -46,7 +51,7 @@ Folder app/code/local/Company/Mymodule/sql/mycompany_mymodule_setup
 File mysql4-install-1.0.0.php with default content
 Entry with initial version in module config.xml file
 Entry with setup resource in config.xml file
-3. upgrade module
+## upgrade module
 Syntax:
 zf upgrade mage-module
 Will ask for:
@@ -65,12 +70,15 @@ zf upgrade mage-module mycompany/mymodule inc *.*.1
 Will create:
 File mysql4-upgrade-x.x.x-y.y.y.php with default content
 Entry with new version in module config.xml file
-entities tools
+
+***
+
+# entities tools
 add
 model
 block
 helper
-1. add model
+## add model
 Syntax:
 zf add mage-model
 Will ask for:
@@ -82,7 +90,7 @@ Mage tool will try to automatically find local module with models namespace defi
 Will create:
 Folder app/code/local/Company/Mymodule/Model if not exist
 File app/code/local/Company/Mymodule/Model/Trololo/Upyachka.php with class content
-2. add block
+## add block
 Syntax:
 zf add mage-block
 Will ask for:
@@ -94,7 +102,7 @@ Mage tool will try to automatically find local module with blocks namespace defi
 Will create:
 Folder app/code/local/Company/Mymodule/Block if not exist
 File app/code/local/Company/Mymodule/Block/Trololo/Upyachka.php with class content
-3. add helper
+## add helper
 Syntax:
 zf add mage-helper
 Will ask for:
@@ -113,7 +121,9 @@ helper
 resource model
 action - coming soon
  
-1. rewrite model
+***
+
+## rewrite model
 Syntax:
 zf rewrite mage-model
 Will ask for:
@@ -129,7 +139,7 @@ Folder app/code/local/Company/Mymodule/Model if not exist
 File app/code/local/Company/Mymodule/Model/Catalog/Product.php with class content
 Rewrite rules in the module config.xml
  
-2. rewrite block
+## rewrite block
 Syntax:
 zf rewrite mage-block
 Will ask for:
@@ -145,7 +155,7 @@ Folder app/code/local/Company/Mymodule/Block if not exist
 File app/code/local/Company/Mymodule/Block/Catalog/Product/View.php with class content
 Rewrite rules in the module config.xml
  
-3. rewrite helper
+## rewrite helper
 Syntax:
 zf rewrite mage-helper
 Will ask for:
@@ -161,7 +171,7 @@ Folder app/code/local/Company/Mymodule/Helper if not exist
 File app/code/local/Company/Mymodule/Helper/Customer/Data.php with class content
 Rewrite rules in the module config.xml
  
-4. rewrite resource model
+## rewrite resource model
 Syntax:
 zf rewrite mage-rmodel
 Will ask for:
@@ -177,13 +187,14 @@ Folder app/code/local/Company/Mymodule/Model if not exist
 File app/code/local/Company/Mymodule/Model/Catalog/Product/Collection.php with class content
 Rewrite rules in the module config.xml
  
+***
  
 create (it’s just a bit more strict form of add)
 model
 block
 helper
 action - coming soon
-1. create model
+## create model
 Syntax:
 zf create mage-model
 Will ask for:
@@ -198,7 +209,7 @@ Folder app/code/local/Company/Mymodule/Model if not exist
 File app/code/local/Company/Mymodule/Model/Trololo/Upyachka.php with class content
 Models namespace mymodule in the module config.xml if not exists
  
-2. create block
+## create block
 Syntax:
 zf create mage-block
  
@@ -214,7 +225,7 @@ Folder app/code/local/Company/Mymodule/Block if not exist
 File app/code/local/Company/Mymodule/Block/Trololo/Upyachka.php with class content
 Blocks namespace mymodule in the module config.xml if not exists
  
-3. create helper
+## create helper
 Syntax:
 zf create mage-helper
 Will ask for:
@@ -228,5 +239,3 @@ Will create:
 Folder app/code/local/Company/Mymodule/Helper if not exist
 File app/code/local/Company/Mymodule/Helper/Trololo/Upyachka.php with class content
 Helpers namespace mymodule in the module config.xml if not exists
- 
-Изменить эту страницу (при наличии разрешения)–Опубликовано с помощью Документов Google –Сообщение о нарушении–Интервал автоматического обновления в минутах: 5

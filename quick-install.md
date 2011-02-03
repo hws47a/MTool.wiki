@@ -31,45 +31,46 @@ Will ask for:
 One line syntax:  
 `zf create mage-module company/module`
  
-Will create:
-Folder app/code/local/Company/Mymodule/etc
-File config.xml with default content
-File app/etc/modules/Company_Mymodule.xml with default content
+Will create:  
+Folder app/code/local/Company/Mymodule/etc  
+File config.xml with default content  
+File app/etc/modules/Company_Mymodule.xml with default content  
  
 ## install module
-Syntax:
-zf install mage-module
-Will ask for:
-> target module: mycompany/mymodule
-> initial module version: 1.0.0
+Syntax:  
+`zf install mage-module`  
+Will ask for:  
+         target module: mycompany/mymodule
+         initial module version: 1.0.0
  
-Oneline syntax:
-zf install mage-module mycompany/mymodule 1.0.0
+Oneline syntax:  
+`zf install mage-module mycompany/mymodule 1.0.0`  
  
-Will create:
-Folder app/code/local/Company/Mymodule/sql/mycompany_mymodule_setup
-File mysql4-install-1.0.0.php with default content
-Entry with initial version in module config.xml file
-Entry with setup resource in config.xml file
-## upgrade module
-Syntax:
-zf upgrade mage-module
-Will ask for:
-> target module: mycompany/mymodule
-> how to upgrade (exact version r increment): ”to” or “inc”
+Will create:  
+Folder app/code/local/Company/Mymodule/sql/mycompany_mymodule_setup  
+File mysql4-install-1.0.0.php with default content  
+Entry with initial version in module config.xml file  
+Entry with setup resource in config.xml file  
+
+## upgrade module  
+Syntax:  
+`zf upgrade mage-module`  
+Will ask for:  
+         target module: mycompany/mymodule
+         how to upgrade (exact version r increment): ”to” or “inc”
 -- in case of “to”
-> module version: 1.0.0
+         module version: 1.0.0
 -- in case of “inc”
-> increment version mask: *.*.1 - will increment to 1 in 3rd segment
+         increment version mask: *.*.1 - will increment to 1 in 3rd segment
  
-Oneline syntax:
-zf upgrade mage-module mycompany/mymodule to 1.0.0
-or
-zf upgrade mage-module mycompany/mymodule inc *.*.1
+Oneline syntax:  
+`zf upgrade mage-module mycompany/mymodule to 1.0.0`   
+or  
+`zf upgrade mage-module mycompany/mymodule inc *.*.1`  
  
-Will create:
-File mysql4-upgrade-x.x.x-y.y.y.php with default content
-Entry with new version in module config.xml file
+Will create:  
+File mysql4-upgrade-x.x.x-y.y.y.php with default content  
+Entry with new version in module config.xml file  
 
 ***
 

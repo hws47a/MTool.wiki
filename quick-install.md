@@ -1,4 +1,4 @@
-# linux  
+# quick install 
 # linux  
 1. Download ZF (minimal package)  
 1. Extract ZF archive somewhere like /home/username/lib/ZendFramework  

@@ -1,3 +1,3 @@
 Welcome to the MTool wiki!
 
-Browse pages, please
+User's manual can be found here: [[quick install]]

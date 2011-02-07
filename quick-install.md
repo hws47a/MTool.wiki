@@ -7,7 +7,7 @@
 1. Download mage tool archive  
 1. Extract it to the library directory /home/username/lib/MTool  
 1. On this step lib directory will contain ZendFramework and MTool  
-1. Under the home directory create file ~/.zf  
+1. Under the home directory create file ~/.zf.ini  
 1. Paste the following 2 lines inside:  
          php.include_path=".:/home/username/lib/MTool:~/lib/ZendFramework/library:/usr/bin/pear"
          basicloader.classes.1 = "MtoolManifest"

@@ -15,9 +15,9 @@
 if no license path specified then default license will be used (the same as in the magento CE)  
 example of licensefile:  
 
-@license http://opensource.org/licenses/osl-3.0.php  Open Software License (OSL 3.0)  
-This source file is subject to the Open Software License (OSL 3.0)  
-that is bundled with this package in the file LICENSE.txt.  
-It is also available through the world-wide-web at this URL:  
-http://opensource.org/licenses/osl-3.0.php  
+          @license http://opensource.org/licenses/osl-3.0.php  Open Software License (OSL 3.0)  
+          This source file is subject to the Open Software License (OSL 3.0)  
+          that is bundled with this package in the file LICENSE.txt.  
+          It is also available through the world-wide-web at this URL:  
+          http://opensource.org/licenses/osl-3.0.php  
 

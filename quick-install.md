@@ -15,9 +15,6 @@
 1. Browse to the magento project root and then execute tool commands  
 
 
-# windows
-I did not have any luck installing zend tool on Windows.  
-
 ***
 
 # module tools

@@ -14,3 +14,17 @@
 1. Execute `zf info mtool` to ensure it’s working  
 1. Browse to the magento project root and then execute tool commands  
 
+# windows denwer
+1. Download ZF  
+1. Extract library path of ZF archive somewhere like C:\\WebServer\\home\\library  
+1. Add "C:\\webserver\\usr\\local\\php5" to Windows PATH environment variable
+1. Extract zf.bat and zf.php from ZF archive to "C:\\webserver\\usr\\local\\php5" path
+1. Execute `zf --help`  and ensure it works  
+1. Download mage tool archive  
+1. Extract it to the library directory C:\\WebServer\\home\\library\\MTool  
+1. On this step lib directory will contain ZendFramework and MTool  
+1. Use zf --setup config-file command  
+1. Paste the following line to the created file:  
+         basicloader.classes.1 = "MtoolManifest"
+1. Execute `zf info mtool` to ensure it’s working  
+1. Browse to the magento project root and then execute tool commands  

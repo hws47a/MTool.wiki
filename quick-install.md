@@ -17,9 +17,10 @@
 # windows denwer
 1. Download ZF  
 1. Extract library path of ZF archive somewhere like C:\\WebServer\\home\\library  
-1. Add "C:\\webserver\\usr\\local\\php5" and "C:\\WebServer\\home\\library" to the Windows PATH environment variable
+1. Add "C:\\webserver\\usr\\local\\php5" to the Windows PATH environment variable
 1. Try to execute "php -v" to ensure it works
 1. Extract zf.bat and zf.php from ZF archive to "C:\\webserver\\usr\\local\\php5" path
+1. Add "C:\\WebServer\\home\\library" to include_path directive
 1. Execute `zf --help` and ensure it works  
 1. Download mage tool archive  
 1. Extract it to the library directory C:\\WebServer\\home\\library\\MTool  

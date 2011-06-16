@@ -11,6 +11,7 @@ config file will be created automatically during the process of creation a modul
           1.path = "/home/vsushkov/www/mage13"
           1.author = "For example, Dan Kocherga <vsushkov@oggettoweb.com>"
           1.license_path = "/home/vsushkov/www/mage13/osl.lic"
+          1.module_owner = "Oggetto Web"
 
 
 if no license path specified then default license will be used (the same as in the magento CE)  

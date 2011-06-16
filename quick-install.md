@@ -14,7 +14,7 @@
 1. Execute `zf info mtool` to ensure it’s working  
 1. Browse to the magento project root and then execute tool commands  
 
-# windows denwer
+# windows
 1. Download ZF  
 1. Extract library path of ZF archive somewhere like C:\\WebServer\\home\\library  
 1. Add "C:\\webserver\\usr\\local\\php5" to the Windows PATH environment variable

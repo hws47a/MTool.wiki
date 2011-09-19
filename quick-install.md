@@ -30,3 +30,17 @@
          `basicloader.classes.1 = "MtoolManifest"`
 1. Execute `zf info mtool` to ensure it’s working  
 1. Browse to the magento project root and then execute tool commands  
+
+# Mac OS 10.6 XAMPP 1.7.3 (maybe other versions of OSX and XAMPP too)  
+1. Download ZF (minimal package)  
+1. Extract ZF archive somewhere like /Users/username/lib/ZendFramework  
+1. Create symbolic link to ZF: `sudo ln -s /Users/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  
+1. Execute `zf`  and ensure it works  
+1. Download mage tool archive and extract it to the library directory /Users/username/lib/MTool OR clone this repo to the /Users/username/lib folder using [Github for Mac](http://mac.github.com/)
+1. On this step lib directory will contain ZendFramework and MTool  
+1. Under the home directory create file .zf.ini (`touch ~/.zf.ini`)  
+1. Paste the following 2 lines inside:  
+         php.include_path=".:/Users/username/lib/MTool:/Users/username/lib/ZendFramework/library:/usr/bin/pear"
+         basicloader.classes.1 = "MtoolManifest"
+1. Execute `zf info mtool` to ensure it’s working  
+1. Browse to the magento project root and then execute tool commands  

@@ -1,16 +1,28 @@
 # quick install 
 # linux  
-1. Download ZF (minimal package)  
-1. Extract ZF archive somewhere like /home/username/lib/ZendFramework  
-1. Create symbolic link to ZF: `ln -s /home/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  
-1. Execute `zf --help`  and ensure it works  
-1. Download mage tool archive  
-1. Extract it to the library directory /home/username/lib/MTool  
-1. On this step lib directory will contain ZendFramework and MTool  
-1. Under the home directory create file ~/.zf.ini  
-1. Paste the following 2 lines inside:  
-         php.include_path=".:/home/username/lib/MTool:~/lib/ZendFramework/library:/usr/bin/pear"
-         basicloader.classes.1 = "MtoolManifest"
+1. Install ZF:
+
+    For debian: `apt-get install zend-framework-bin`
+    
+    For others:
+
+    Download ZF version 1 (minimal package) - http://www.zend.com/community/downloads  
+    
+    Extract ZF archive somewhere like /home/_username_/lib/ZendFramework  
+
+    Create symbolic link to ZF: `sudo ln -s /home/_username_/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`
+
+    Make zf executable: `sudo chmod +x /usr/local/bin/zf`  
+
+2. Execute `zf --help`  and ensure it works  
+1. Download mage tool `git clone git://github.com/dankocherga/MTool.git /home/_username_/lib/MTool`
+1. Use `zf --setup config-file` command to create ~/.zf.ini
+1. inside:  
+    
+    Past into php.include_path - /home/_username_/lib/MTool
+
+    Add basicloader.classes.1 = "MtoolManifest"
+
 1. Execute `zf info mtool` to ensure it’s working  
 1. Browse to the magento project root and then execute tool commands  
 

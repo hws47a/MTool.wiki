@@ -225,25 +225,40 @@ Helpers namespace mymodule in the module config.xml if not exists.
 
 
 ## create controller
+
 Syntax:
+
 `zf create mage-controller`
+
 Will ask for:
+
          module: Company/Mymodule
+
          controller path: route/controller_path
  
 Oneline syntax:
+
 `zf create mage-controller company/mymodule ololo/trololo_upyachka`
 
 Will create:
+
 Folder app/code/local/Company/Mymodule/controllers if not exist
+
 File app/code/local/Company/Mymodule/controllers/Trololo/UpyachkaController.php with class content
+
 Route ololo in the module config.xml if not exists
 
+
 Another exapmle with adminhtml controller
+
 `zf create mage-controller company/module admin/trololo_upyachka`
 
+
 Will create:
+
 Folder app/code/local/Company/Mymodule/controllers if not exist
+
 File app/code/local/Company/Mymodule/controllers/Adminhtml/Trololo/UpyachkaController.php with class content 
+
 And add this module to admin route in the module config.xml if not exists
 

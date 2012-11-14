@@ -176,6 +176,7 @@ Rewrite rules in the module config.xml
 1. block
 1. helper
 1. controller
+1. table entity
 
 ## create model
 Syntax:  
@@ -247,4 +248,26 @@ Will create:
 Folder app/code/local/Company/Mymodule/controllers if not exist  
 File app/code/local/Company/Mymodule/controllers/Adminhtml/Trololo/UpyachkaController.php with class content   
 And add this module to admin route in the module config.xml if not exists  
-
+  
+## create table entity  
+  
+Method to create model, resource model and collection, create resource model config and entity table config  
+  
+Syntax:  
+`zf create mage-table-entity`  
+  
+Will ask for:  
+    Module: Company/Mymodule  
+    Path: mymodule/trololo  
+    Entity Path: trololo  
+    Table Name: mymodule_trololo  
+  
+One line syntax:  
+`zf create mage-table-entity Company/Module mymodule/trololo trololo mymodule_trololo`  
+  
+Will create:  
+File app/code/local/Company/Mymodule/Model/Trololo.php  
+File app/code/local/Company/Mymodule/Model/Resource/Trololo.php  
+File app/code/local/Company/Mymodule/Model/Resource/Trololo/Collection.php  
+Resource model config if not exist
+Entity table config

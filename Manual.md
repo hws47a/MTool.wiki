@@ -176,6 +176,7 @@ Rewrite rules in the module config.xml
 1. block
 1. helper
 1. controller
+1. table entity
 
 ## create model
 Syntax:  
@@ -224,41 +225,49 @@ File app/code/local/Company/Mymodule/Helper/Trololo/Upyachka.php with class cont
 Helpers namespace mymodule in the module config.xml if not exists.  
 
 
-## create controller
-
-Syntax:
-
-`zf create mage-controller`
-
-Will ask for:
-
-         module: Company/Mymodule
-
-         controller path: route/controller_path
- 
-Oneline syntax:
-
-`zf create mage-controller company/mymodule ololo/trololo_upyachka`
-
-Will create:
-
-Folder app/code/local/Company/Mymodule/controllers if not exist
-
-File app/code/local/Company/Mymodule/controllers/Trololo/UpyachkaController.php with class content
-
-Route ololo in the module config.xml if not exists
-
-
-Another exapmle with adminhtml controller
-
-`zf create mage-controller company/module admin/trololo_upyachka`
-
-
-Will create:
-
-Folder app/code/local/Company/Mymodule/controllers if not exist
-
-File app/code/local/Company/Mymodule/controllers/Adminhtml/Trololo/UpyachkaController.php with class content 
-
-And add this module to admin route in the module config.xml if not exists
-
+## create controller  
+Syntax:  
+`zf create mage-controller`  
+  
+Will ask for:  
+         module: Company/Mymodule  
+         controller path: route/controller_path  
+   
+Oneline syntax:  
+`zf create mage-controller company/mymodule ololo/trololo_upyachka`  
+  
+Will create:  
+Folder app/code/local/Company/Mymodule/controllers if not exist  
+File app/code/local/Company/Mymodule/controllers/Trololo/UpyachkaController.php with class content  
+Route ololo in the module config.xml if not exists  
+  
+Another exapmle with adminhtml controller  
+`zf create mage-controller company/module admin/trololo_upyachka`  
+  
+Will create:  
+Folder app/code/local/Company/Mymodule/controllers if not exist  
+File app/code/local/Company/Mymodule/controllers/Adminhtml/Trololo/UpyachkaController.php with class content   
+And add this module to admin route in the module config.xml if not exists  
+  
+## create table entity  
+  
+Method to create model, resource model and collection, create resource model config and entity table config  
+  
+Syntax:  
+`zf create mage-table-entity`  
+  
+Will ask for:  
+    Module: Company/Mymodule  
+    Path: mymodule/trololo  
+    Entity Path: trololo  
+    Table Name: mymodule_trololo  
+  
+One line syntax:  
+`zf create mage-table-entity Company/Module mymodule/trololo trololo mymodule_trololo`  
+  
+Will create:  
+File app/code/local/Company/Mymodule/Model/Trololo.php  
+File app/code/local/Company/Mymodule/Model/Resource/Trololo.php  
+File app/code/local/Company/Mymodule/Model/Resource/Trololo/Collection.php  
+Resource model config if not exist
+Entity table config

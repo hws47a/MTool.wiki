@@ -1,32 +1,25 @@
-# quick install 
-# linux  
-1. Install ZF:
+# quick install  
 
-    For debian: `apt-get install zend-framework-bin`
-    
-    For others:
+## linux  
+1. Install ZF:  
+    For debian: `apt-get install zend-framework-bin`      
 
-    Download ZF version 1 (minimal package) - http://www.zend.com/community/downloads  
-    
+    For others:  
+    [Download ZF version 1 (minimal package)](http://www.zend.com/community/downloads)      
     Extract ZF archive somewhere like /home/_username_/lib/ZendFramework  
-
-    Create symbolic link to ZF: `sudo ln -s /home/_username_/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`
-
+    Create symbolic link to ZF: `sudo ln -s /home/_username_/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  
     Make zf executable: `sudo chmod +x /usr/local/bin/zf`  
 
 2. Execute `zf --help`  and ensure it works  
-1. Download mage tool `git clone git://github.com/dankocherga/MTool.git /home/_username_/lib/MTool`
-1. Use `zf --setup config-file` command to create ~/.zf.ini
-1. inside:  
-    
-    Past into php.include_path - /home/_username_/lib/MTool
-
-    Add basicloader.classes.1 = "MtoolManifest"
-
+1. Download mage tool `git clone git://github.com/dankocherga/MTool.git /home/_username_/lib/MTool`  
+1. Use `zf --setup config-file` command to create ~/.zf.ini  
+1. inside:      
+    Past into php.include_path - /home/_username_/lib/MTool  
+    Add basicloader.classes.1 = "MtoolManifest"  
 1. Execute `zf info mtool` to ensure it’s working  
 1. Browse to the magento project root and then execute tool commands  
 
-# windows
+## windows
 1. Download ZF  
 1. Extract library path of ZF archive somewhere like C:\\WebServer\\home\\library  
 1. Add "C:\\webserver\\usr\\local\\php5" to the Windows PATH environment variable
@@ -43,7 +36,7 @@
 1. Execute `zf info mtool` to ensure it’s working  
 1. Browse to the magento project root and then execute tool commands  
 
-# Mac OS 10.6 XAMPP 1.7.3 (maybe other versions of OSX and XAMPP too)  
+## Mac OS 10.6 XAMPP 1.7.3 (maybe other versions of OSX and XAMPP too)  
 1. Download ZF (minimal package)  
 1. Extract ZF archive somewhere like /Users/username/lib/ZendFramework  
 1. Create symbolic link to ZF: `sudo ln -s /Users/username/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  

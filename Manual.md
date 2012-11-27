@@ -270,4 +270,13 @@ File app/code/local/Company/Mymodule/Model/Trololo.php
 File app/code/local/Company/Mymodule/Model/Resource/Trololo.php  
 File app/code/local/Company/Mymodule/Model/Resource/Trololo/Collection.php  
 Resource model config if not exist
-Entity table config
+Entity table config  
+  
+## CRUD
+  
+1. Create Grid blocks (creates grid container and grid blocks)  
+`zf create-grid-block mage-crud target-module block-path model-path`  
+2. Create Form blocks (creates form container and form blocks)  
+`zf create-form-block mage-crud target-module block-path model-path`  
+3. Create Controller (creates controller and layout for it. controller has methods to manipulate entity)  
+`zf create-controller mage-crud target-module controller-path model-path`

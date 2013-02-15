@@ -115,4 +115,29 @@ $installer->getConnection()->createTable($table);
 ```
 
 8. add columns to grid and fields to edit form  
-???
+8.1 add columns to grid in `app/code/local/VF/Text/Block/Adminhtml/Text/Grid.php` in `_prepareColumns()` method before return statement add  
+```
+        $this->addColumn('text_code', array(
+            'header'    => $this->__('Code'),
+            'type'      => 'text',
+            'index'     => 'text_code'
+        ));
+
+        $this->addColumn('text', array(
+            'header'    => $this->__('Text'),
+            'type'      => 'text',
+            'index'     => 'text'
+        ));
+```
+8.2 add field to edit form in `app/code/local/VF/Text/Block/Adminhtml/Text/Edit/Form.php` in `_prepareForm()` method after add fieldset statement add  
+```
+        $fieldSet->addField('text_code', 'text', array(
+            'label' => $this->__('Code'),
+            'name' => 'text_code'
+        ));
+
+        $fieldSet->addField('text', 'textarea', array(
+            'label' => $this->__('Text'),
+            'name' => 'text'
+        ));
+```

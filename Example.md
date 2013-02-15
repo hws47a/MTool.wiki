@@ -79,9 +79,11 @@ $installer->getConnection()->createTable($table);
 </config>
 ```
 
-7. add layout to connect controller with grid and edit forms  
-7.1 add link to layout file to config.xml to 'config' section:  
-```xml
+7. add layout to connect controller with grid and edit forms
+
+   7.1. add link to layout file to config.xml to 'config' section:
+    
+   ```xml
     <adminhtml>
         <layout>
             <updates>
@@ -91,12 +93,13 @@ $installer->getConnection()->createTable($table);
             </updates>
         </layout>
     </adminhtml>
-```
+   ```
 
-7.2 create layout file `app/design/adminhtml/default/default/vf_text.xml` with this data  
-```xml
-<?xml version="1.0"?>
-<layout>
+   7.2. create layout file `app/design/adminhtml/default/default/vf_text.xml` with this data
+
+   ```xml
+   <?xml version="1.0"?>
+   <layout>
     <adminhtml_text_index>
         <reference name="content">
             <block name="text" type="text/adminhtml_text" />
@@ -111,12 +114,13 @@ $installer->getConnection()->createTable($table);
             <block name="text.edit" type="text/adminhtml_text_edit" />
         </reference>
     </adminhtml_text_edit>
-</layout>
-```
+   </layout>
+   ```
 
 8. add columns to grid and fields to edit form  
-8.1 add columns to grid in `app/code/local/VF/Text/Block/Adminhtml/Text/Grid.php` in `_prepareColumns()` method before return statement add  
-```php
+
+   8.1. add columns to grid in `app/code/local/VF/Text/Block/Adminhtml/Text/Grid.php` in `_prepareColumns()`      method before return statement add  
+   ```php
         $this->addColumn('text_code', array(
             'header'    => $this->__('Code'),
             'type'      => 'text',
@@ -128,9 +132,10 @@ $installer->getConnection()->createTable($table);
             'type'      => 'text',
             'index'     => 'text'
         ));
-```
-8.2 add field to edit form in `app/code/local/VF/Text/Block/Adminhtml/Text/Edit/Form.php` in `_prepareForm()` method after add fieldset statement add  
-```php
+   ```
+
+   8.2. add field to edit form in `app/code/local/VF/Text/Block/Adminhtml/Text/Edit/Form.php` in `_prepareForm()` method after add fieldset statement add  
+   ```php
         $fieldSet->addField('text_code', 'text', array(
             'label' => $this->__('Code'),
             'name' => 'text_code'
@@ -140,4 +145,4 @@ $installer->getConnection()->createTable($table);
             'label' => $this->__('Text'),
             'name' => 'text'
         ));
-```
+   ```

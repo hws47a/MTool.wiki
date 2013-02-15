@@ -92,7 +92,7 @@ $installer->getConnection()->createTable($table);
         </layout>
     </adminhtml>
 ```
-  
+
 7.2 create layout file `app/design/adminhtml/default/default/vf_text.xml` with this data  
 ```
 <?xml version="1.0"?>

@@ -283,5 +283,6 @@ Entity table config
   
 or use can use one command to execute this three at once  
 `zf create mage-crud target-module controller-path model-path [block-path]`  
+  
 Example: `zf create mage-crud VF/Example admin/example example/sample`  
 block-path is optional and will be automatically added as adminhtml/model_path, for this example it will be adminhtml/sample

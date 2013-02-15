@@ -17,7 +17,7 @@ We will create VF_Text
 4. add table creation sql to created installer file, it will be a table with primary key, text_code and text fields    
 open `app/code/local/VF/Text/sql/vf_text_setup/mysql4-install-0.1.0.php`  
 and add  
-```
+```php
 $table = $installer->getConnection()  
     ->newTable($installer->getTable('text/text'))  
     ->addColumn(  
@@ -42,7 +42,7 @@ $installer->getConnection()->createTable($table);
 
 6. add menu item to admin navigation  
     create this file `app/code/local/VF/Text/etc/adminhtml.xml` with  
-```
+```xml
 <?xml version="1.0"?>
 <config>
     <menu>
@@ -81,7 +81,7 @@ $installer->getConnection()->createTable($table);
 
 7. add layout to connect controller with grid and edit forms  
 7.1 add link to layout file to config.xml to 'config' section:  
-```
+```xml
     <adminhtml>
         <layout>
             <updates>
@@ -94,7 +94,7 @@ $installer->getConnection()->createTable($table);
 ```
 
 7.2 create layout file `app/design/adminhtml/default/default/vf_text.xml` with this data  
-```
+```xml
 <?xml version="1.0"?>
 <layout>
     <adminhtml_text_index>
@@ -116,7 +116,7 @@ $installer->getConnection()->createTable($table);
 
 8. add columns to grid and fields to edit form  
 8.1 add columns to grid in `app/code/local/VF/Text/Block/Adminhtml/Text/Grid.php` in `_prepareColumns()` method before return statement add  
-```
+```php
         $this->addColumn('text_code', array(
             'header'    => $this->__('Code'),
             'type'      => 'text',
@@ -130,7 +130,7 @@ $installer->getConnection()->createTable($table);
         ));
 ```
 8.2 add field to edit form in `app/code/local/VF/Text/Block/Adminhtml/Text/Edit/Form.php` in `_prepareForm()` method after add fieldset statement add  
-```
+```php
         $fieldSet->addField('text_code', 'text', array(
             'label' => $this->__('Code'),
             'name' => 'text_code'

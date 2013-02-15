@@ -38,10 +38,81 @@ $table = $installer->getConnection()
 $installer->getConnection()->createTable($table);  
 ```
 5. create a crud. This command will create a controller, grid blocks and edit form blocks    
-`zf create mage-crud VF/Text admin/text text/text`
+`zf create mage-crud VF/Text admin/text text/text text/adminhtml_text`
 
-6. add layout to connect controller with grid and edit forms  
-???
+6. add menu item to admin navigation  
+    create this file `app/code/local/VF/Text/etc/adminhtml.xml` with  
+```
+<?xml version="1.0"?>
+<config>
+    <menu>
+        <vf translate="title">
+            <title>VF</title>
+            <sort_order>85</sort_order>
+            <children>
+                <text translate="title">
+                    <title>Text</title>
+                    <sort_order>10</sort_order>
+                    <action>adminhtml/text</action>
+                </text>
+            </children>
+        </vf>
+    </menu>
+    <acl>
+        <resources>
+            <admin>
+                <children>
+                    <vf translate="title">
+                        <title>VF</title>
+                        <sort_order>85</sort_order>
+                        <children>
+                            <text translate="title">
+                                <title>Text</title>
+                                <sort_order>10</sort_order>
+                            </text>
+                        </children>
+                    </vf>
+                </children>
+            </admin>
+        </resources>
+    </acl>
+</config>
+```
 
-7. add columns to grid and fields to edit form  
+7. add layout to connect controller with grid and edit forms  
+7.1 add link to layout file to config.xml to 'config' section:  
+```
+    <adminhtml>
+        <layout>
+            <updates>
+                <vf_text>
+                    <file>vf_text.xml</file>
+                </vf_text>
+            </updates>
+        </layout>
+    </adminhtml>
+``` 
+
+7.2 create layout file `app/design/adminhtml/default/default/vf_text.xml` with this data  
+```
+<?xml version="1.0"?>
+<layout>
+    <adminhtml_text_index>
+        <reference name="content">
+            <block name="text" type="text/adminhtml_text" />
+        </reference>
+    </adminhtml_text_index>
+    <adminhtml_text_grid>
+        <remove name="root" />
+        <block name="text.grid" type="text/adminhtml_text_grid" output="toHtml" />
+    </adminhtml_text_grid>
+    <adminhtml_text_edit>
+        <reference name="content">
+            <block name="text.edit" type="text/adminhtml_text_edit" />
+        </reference>
+    </adminhtml_text_edit>
+</layout>
+```
+
+8. add columns to grid and fields to edit form  
 ???

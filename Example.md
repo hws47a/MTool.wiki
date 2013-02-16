@@ -79,47 +79,9 @@ $installer->getConnection()->createTable($table);
 </config>
 ```
 
-7. add layout to connect controller with grid and edit forms
+7. add columns to grid and fields to edit form  
 
-   7.1. add link to layout file to config.xml to 'config' section:
-    
-   ```xml
-    <adminhtml>
-        <layout>
-            <updates>
-                <vf_text>
-                    <file>vf_text.xml</file>
-                </vf_text>
-            </updates>
-        </layout>
-    </adminhtml>
-   ```
-
-   7.2. create layout file `app/design/adminhtml/default/default/vf_text.xml` with this data
-
-   ```xml
-   <?xml version="1.0"?>
-   <layout>
-    <adminhtml_text_index>
-        <reference name="content">
-            <block name="text" type="text/adminhtml_text" />
-        </reference>
-    </adminhtml_text_index>
-    <adminhtml_text_grid>
-        <remove name="root" />
-        <block name="text.grid" type="text/adminhtml_text_grid" output="toHtml" />
-    </adminhtml_text_grid>
-    <adminhtml_text_edit>
-        <reference name="content">
-            <block name="text.edit" type="text/adminhtml_text_edit" />
-        </reference>
-    </adminhtml_text_edit>
-   </layout>
-   ```
-
-8. add columns to grid and fields to edit form  
-
-   8.1. add columns to grid in `app/code/local/VF/Text/Block/Adminhtml/Text/Grid.php` in `_prepareColumns()`      method before return statement add  
+   7.1. add columns to grid in `app/code/local/VF/Text/Block/Adminhtml/Text/Grid.php` in `_prepareColumns()`      method before return statement add  
    ```
         $this->addColumn('text_code', array(
             'header'    => $this->__('Code'),
@@ -134,7 +96,7 @@ $installer->getConnection()->createTable($table);
         ));
    ```
 
-   8.2. add field to edit form in `app/code/local/VF/Text/Block/Adminhtml/Text/Edit/Form.php` in `_prepareForm()` method after add fieldset statement add  
+   7.2. add field to edit form in `app/code/local/VF/Text/Block/Adminhtml/Text/Edit/Form.php` in `_prepareForm()` method after add fieldset statement add  
    ```
         $fieldSet->addField('text_code', 'text', array(
             'label' => $this->__('Code'),

@@ -283,6 +283,42 @@ Entity table config
   
 or use can use one command to execute this three at once  
 `zf create mage-crud target-module controller-path model-path [block-path]`  
+also this command will create needed layout for crud
   
-Example: `zf create mage-crud VF/Example admin/example example/sample`  
-block-path is optional and will be automatically added as adminhtml/model_path, for this example it will be adminhtml/sample
+Example: `zf create mage-crud VF/Example admin/example example/sample example/adminhtml_sample`  
+  
+## add-admin-layout mage-design
+  
+Method to adminhtml layout update config and layout file  
+  
+Syntax:  
+`zf add-admin-layout mage-design`  
+  
+Will ask for:  
+    Module: Company/Mymodule  
+  
+One line syntax:  
+`zf add-admin-layout mage-design Company/Module`  
+  
+Will create:  
+File app/design/adminhtml/default/default/layout/company_module.xml  
+Layout update config  
+  
+
+## add-frontend-layout mage-design
+  
+Method to frontend layout update config and layout file  
+  
+Syntax:  
+`zf add-frontend-layout mage-design`  
+  
+Will ask for:  
+    Module: Company/Mymodule  
+  
+One line syntax:  
+`zf add-frontend-layout mage-design Company/Module`  
+  
+Will create:  
+File app/design/frontend/base/default/layout/company_module.xml  
+Layout update config  
+  

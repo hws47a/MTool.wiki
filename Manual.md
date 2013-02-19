@@ -258,12 +258,11 @@ Syntax:
   
 Will ask for:  
     Module: Company/Mymodule  
-    Path: mymodule/trololo  
-    Entity Path: trololo  
+    Path: mymodule/trololo   
     Table Name: mymodule_trololo  
   
 One line syntax:  
-`zf create mage-table-entity Company/Module mymodule/trololo trololo mymodule_trololo`  
+`zf create mage-table-entity Company/Module mymodule/trololo mymodule_trololo`  
   
 Will create:  
 File app/code/local/Company/Mymodule/Model/Trololo.php  

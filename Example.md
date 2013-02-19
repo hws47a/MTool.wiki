@@ -5,11 +5,10 @@ We will create VF_Text
 `zf create mage-module VF/Text`  
   
 2. create model / resource model / collection to work with data  
-`zf create mage-table-entity VF/Text text/text text text`  
+`zf create mage-table-entity VF/Text text/text text`  
   
     `text/text` = model_namespace/model_path  
-    next `text` = entity name  
-    last `text` = table name  
+    `text` = table name  
   
 3. create an installer to create a table with data  
 `zf install mage-module VF/Text 0.1.0`  

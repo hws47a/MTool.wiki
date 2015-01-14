@@ -32,7 +32,8 @@ $table = $installer->getConnection()
     )  
     ->addColumn(  
         'text', Varien_Db_Ddl_Table::TYPE_TEXT, null, array(), 'Text'  
-    );  
+    )
+    ->setComment('Text Entity Table');  
     
 $installer->getConnection()->createTable($table);  
 ```

@@ -6,12 +6,12 @@
 
     For others:  
     [Download ZF version 1 (minimal package)](http://www.zend.com/community/downloads)      
-    Extract ZF archive somewhere like /home/_username_/lib/ZendFramework  
-    Create symbolic link to ZF: `sudo ln -s /home/_username_/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  
+    Extract ZF archive somewhere like ~/lib/ZendFramework  
+    Create symbolic link to ZF: `sudo ln -s ~/lib/ZendFramework/bin/zf.sh /usr/local/bin/zf`  
     Make zf executable: `sudo chmod +x /usr/local/bin/zf`  
 
 2. Execute `zf --help`  and ensure it works  
-1. Download mage tool `git clone git://github.com/dankocherga/MTool.git /home/_username_/lib/MTool`  
+1. Download mage tool `git clone git://github.com/hws47a/MTool.git ~/lib/MTool`  
 1. Use `zf --setup config-file` command to create ~/.zf.ini  
 1. inside:      
     Past into php.include_path - /home/_username_/lib/MTool  
